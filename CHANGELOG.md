@@ -3,6 +3,7 @@ All notable changes to this project will be documented in this file.
 This project uses the changelog in accordance with [keepchangelog](http://keepachangelog.com/). Please use this to write notable changes, which is not the same as git commit log...
 
 ## [unreleased][unreleased]
+- Changed `lf search` - on PM5, when nothing is found it probes 134/250/375/500 kHz and decodes the strongest carrier (@klks)
 - Changed PM5 antenna band now follows the LF carrier (125/134/250/375/500 kHz) on every LF command, `hw tune` sweep included (@klks)
 - Fixed `hf 14b` reader - long tag frames failed, the subcarrier phase drifts away from the reference in them; the RDV4 receive loop also had no cycles to spare (@iceman1001)
 - Fixed `hf iclass sim` - blocks the reader may not read, and the UPDATE of a key, answer FF, as the PicoPass 2KS datasheet says (@matrix)
